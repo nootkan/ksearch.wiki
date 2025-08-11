@@ -18,7 +18,7 @@ Compatibility: Updated for modern Perl versions and web standards
 Design: Complete responsive redesign with HTML5 and modern CSS
 Accessibility: WCAG compliance with keyboard navigation and screen reader support
 Documentation: Comprehensive installation and troubleshooting guides
-See the [complete changelog] https://github.com/nootkan/ksearch/blob/main/v1.7_Changelog.txt for detailed information.
+See the [complete changelog] (https://github.com/nootkan/ksearch/blob/main/v1.7_Changelog.txt) for detailed information.
 
 What do I need to use KSearch v1.7?
 Web Server: Any server supporting Perl CGI (Apache, Nginx, IIS)
@@ -45,7 +45,7 @@ Set Permissions: Configure file permissions (755 for scripts, 644 for configs)
 Edit Configuration: Update paths and settings in configuration.pl
 Run Indexer: Index your website content
 Test Search: Verify search functionality works
-See the [complete README] https://github.com/nootkan/ksearch/blob/main/README.txt for detailed instructions.
+See the [complete README] (https://github.com/nootkan/ksearch/blob/main/README.txt) for detailed instructions.
 
 Do I need to install CGI.pm?
 CGI.pm was removed from Perl core in version 5.22 (2015), so you may need to install it separately:
@@ -158,6 +158,6 @@ Solutions:
 Ensure you're using the modernized style.css
 Clear browser cache and reload page
 Verify viewport meta tag is present in HTML templates
-[kSearch v1.7](https://web.archive.org/web/20130805115023/http://www.ksearch.info/) � Copyright 2012-2025, All rights reserved.
+[kSearch v1.7](https://web.archive.org/web/20130805115023/http://www.ksearch.info/) Copyright 2012-2025, All rights reserved.
 
 Modernized and secured for current web standards.
