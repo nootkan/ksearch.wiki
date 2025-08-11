@@ -45,7 +45,7 @@ Set Permissions: Configure file permissions (755 for scripts, 644 for configs)
 Edit Configuration: Update paths and settings in configuration.pl
 Run Indexer: Index your website content
 Test Search: Verify search functionality works
-See the [complete README] for detailed instructions.
+See the [complete README] <a href="https://github.com/nootkan/ksearch/blob/main/README.txt"</a> for detailed instructions.
 
 Do I need to install CGI.pm?
 CGI.pm was removed from Perl core in version 5.22 (2015), so you may need to install it separately:
