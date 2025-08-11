@@ -18,7 +18,7 @@ Compatibility: Updated for modern Perl versions and web standards
 Design: Complete responsive redesign with HTML5 and modern CSS
 Accessibility: WCAG compliance with keyboard navigation and screen reader support
 Documentation: Comprehensive installation and troubleshooting guides
-See the [complete changelog] for detailed information.
+See the <a href="https://github.com/nootkan/ksearch/blob/main/v1.7_Changelog.txt" [complete changelog] </a> for detailed information.
 
 What do I need to use KSearch v1.7?
 Web Server: Any server supporting Perl CGI (Apache, Nginx, IIS)
