@@ -1,38 +1,6 @@
 Welcome to the ksearch wiki!
 
-KSearch v1.7 - [Modernized & Secured!](https://github.com/ksearch)
-Admin FAQs KScripts - KSearch
-Need more help? [Discuss it in our Forum](https://web.archive.org/web/20130806170710/http://support.ksearch.info/)
 
-[General](https://github.com/nootkan/ksearch/wiki/_new#general) [Installation](https://github.com/nootkan/ksearch/wiki/_new#install) [Security](https://github.com/nootkan/ksearch/wiki/_new#security) [v1.7 Updates](https://github.com/nootkan/ksearch/wiki/_new#modernization) [Troubleshooting](https://github.com/nootkan/ksearch/wiki/_new#common_problems)
-[General](https://github.com/nootkan/ksearch/wiki/_new#general)
-[What is KSearch v1.7?](https://github.com/nootkan/ksearch/wiki/_new#whatisksearch)
-[What's new in version 1.7?](https://github.com/nootkan/ksearch/wiki/_new#whatsnewin17)
-[What do I need to use KSearch v1.7?](https://github.com/nootkan/ksearch/wiki/_new#requirements)
-[How does KSearch work?](https://github.com/nootkan/ksearch/wiki/_new#howdoesitwork)
-[Installation and Setup](https://github.com/nootkan/ksearch/wiki/_new#install)
-[How do I install KSearch v1.7?](https://github.com/nootkan/ksearch/wiki/_new#installation)
-[Do I need to install CGI.pm?](https://github.com/nootkan/ksearch/wiki/_new#cgipmneed)
-[How do I upgrade from v1.6 to v1.7?](https://github.com/nootkan/ksearch/wiki/_new#upgrade)
-[How do I set the Perl path?](https://github.com/nootkan/ksearch/wiki/_new#perlpath)
-[How do I set file permissions?](https://github.com/nootkan/ksearch/wiki/_new#filepermissions)
-[How do I configure KSearch?](https://github.com/nootkan/ksearch/wiki/_new#configuration)
-[Security Features](https://github.com/nootkan/ksearch/wiki/_new#security)
-[What security improvements are in v1.7?](https://github.com/nootkan/ksearch/wiki/_new#security_improvements)
-[What are the password requirements?](https://github.com/nootkan/ksearch/wiki/_new#password_requirements)
-[Is PDF indexing secure?](https://github.com/nootkan/ksearch/wiki/_new#pdf_security)
-[How does input validation work?](https://github.com/nootkan/ksearch/wiki/_new#input_validation)
-[Modern Features](https://github.com/nootkan/ksearch/wiki/_new#modernization)
-[Is KSearch mobile-friendly?](https://github.com/nootkan/ksearch/wiki/_new#responsive_design)
-[What browsers are supported?](https://github.com/nootkan/ksearch/wiki/_new#modern_browsers)
-[What accessibility features are included?](https://github.com/nootkan/ksearch/wiki/_new#accessibility)
-[How has performance improved?](https://github.com/nootkan/ksearch/wiki/_new#performance)
-[Troubleshooting](https://github.com/nootkan/ksearch/wiki/_new#common_problems)
-[CGI module not found error](https://github.com/nootkan/ksearch/wiki/_new#cgi_module_error)
-[Authentication error on indexer](https://github.com/nootkan/ksearch/wiki/_new#authentication_error)
-[Permission denied errors](https://github.com/nootkan/ksearch/wiki/_new#permission_denied)
-[Search returns no results](https://github.com/nootkan/ksearch/wiki/_new#no_results)
-[Mobile display issues](https://github.com/nootkan/ksearch/wiki/_new#mobile_display)
 General
 What is KSearch v1.7?
 KSearch v1.7 is a completely modernized and secured version of the classic KSearch website search engine. It maintains all the powerful features of the original while adding:
